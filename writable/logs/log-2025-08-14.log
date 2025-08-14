@@ -1,0 +1,27 @@
+CRITICAL - 2025-08-14 10:45:14 --> Argument 2 passed to view() must be of the type array, null given, called in W:\domains\localhost\theme_web\app\Controllers\NewController.php on line 11
+in SYSTEMPATH\Common.php on line 1172.
+ 1 APPPATH\Controllers\NewController.php(11): view()
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\NewController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 10:47:08 --> Argument 2 passed to view() must be of the type array, null given, called in W:\domains\localhost\theme_web\app\Controllers\NewController.php on line 11
+in SYSTEMPATH\Common.php on line 1172.
+ 1 APPPATH\Controllers\NewController.php(11): view()
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\NewController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-14 10:48:01 --> Invalid file: partials/menu.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\View\View.php(431): CodeIgniter\View\View->render()
+ 3 APPPATH\Views\dashboard-job.php(22): CodeIgniter\View\View->include()
+ 4 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\dashboard-job.php')
+ 5 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render()
+ 7 APPPATH\Controllers\NewController.php(11): view()
+ 8 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\NewController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
